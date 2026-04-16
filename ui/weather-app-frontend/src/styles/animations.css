@@ -1,0 +1,18 @@
+@keyframes sunRotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.sun-icon {
+  animation: sunRotate 10s linear infinite;
+  filter: drop-shadow(0 0 20px #fbbf24);
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.float-anim {
+  animation: float 3s ease-in-out infinite;
+}

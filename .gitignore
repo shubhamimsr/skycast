@@ -1,0 +1,18 @@
+# Frontend
+ui/weather-app-frontend/node_modules/
+ui/weather-app-frontend
+frontend/.env
+frontend/build/
+
+# Backend
+service/service
+service/service/target/
+service/service/src/main/resources/application.properties
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

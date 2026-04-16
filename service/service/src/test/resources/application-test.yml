@@ -1,0 +1,26 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.H2Dialect
+  flyway:
+    enabled: false
+
+weather:
+  api:
+    base-url: http://localhost:8089
+    key: test-key
+    units: metric
+    default-cities:
+      - TestCity
+
+scheduler:
+  weather:
+    cron: "0 0 2 30 2 ?"

@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap');
+
+:root {
+  /* Set a global light text color */
+  --text-primary: #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.7);
+  --glass-bg: rgba(255, 255, 255, 0.08);
+  --glass-border: rgba(255, 255, 255, 0.15);
+}
+
+body {
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: #0f172a;
+  color: var(--text-primary); /* Default all text to white */
+  overflow-x: hidden;
+}
+
+.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  border-radius: 28px;
+  box-shadow: 0 10px 40px 0 rgba(0, 0, 0, 0.4);
+  color: white !important; /* Forces all text inside cards to be white */
+}
+
+.weather-bg-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  transition: background 1.5s ease;
+}
+
+.temp-display {
+  font-size: 7rem;
+  font-weight: 800;
+  line-height: 1;
+  color: white; /* Fallback */
+  background: linear-gradient(180deg, #ffffff 0%, #cbd5e1 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+/* Unit Toggle Styling */
+.unit-toggle-container {
+  width: 90px;
+  height: 40px;
+  padding: 4px;
+  display: flex;
+  position: relative;
+  cursor: pointer;
+  border-radius: 50px !important; /* Force pill shape */
+  user-select: none;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.toggle-indicator {
+  position: absolute;
+  width: 38px;
+  height: 32px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50px;
+  z-index: 0;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.unit-label {
+  flex: 1;
+  text-align: center;
+  z-index: 1;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.5);
+  transition: color 0.3s ease;
+}
+
+.unit-label.active {
+  color: #ffffff;
+}
+
+/* src/index.css */
+
+:root {
+  /* Set a global light text color */
+  --text-primary: #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.7);
+  --glass-bg: rgba(255, 255, 255, 0.08);
+  --glass-border: rgba(255, 255, 255, 0.15);
+}
+
+body {
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: #0f172a;
+  color: var(--text-primary); /* Default all text to white */
+  overflow-x: hidden;
+}
+
+.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  border-radius: 28px;
+  box-shadow: 0 10px 40px 0 rgba(0, 0, 0, 0.4);
+  color: white !important; /* Forces all text inside cards to be white */
+}
+
+/* Fix for the Temp Display gradient in the screenshot */
+.temp-display {
+  font-size: 7rem;
+  font-weight: 800;
+  line-height: 1;
+  color: white; /* Fallback */
+  background: linear-gradient(180deg, #ffffff 0%, #cbd5e1 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+/* Styling for the small labels like "Humidity", "Wind Speed" */
+.stat-label {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.stat-value {
+  color: var(--text-primary);
+  font-weight: 700;
+  font-size: 1.25rem;
+}
